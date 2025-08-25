@@ -1,0 +1,28 @@
+*
+{
+    margin-left: none;
+    padding: 0%;
+    .formulaire
+    {
+        background-color: antiquewhite;
+        padding: 20px;
+        padding: 10%;
+        margin: auto;
+        border-radius: 15px;
+        padding: 2rem;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.05);
+    text-align: center;
+    padding: 2cm;
+    }
+    .listes
+    {
+        padding: 10px;
+        text-align: center;
+        box-sizing: border-box;
+        border: 0ch;
+        margin: 30px;
+        text-decoration: double;
+        
+        
+    }
+}
